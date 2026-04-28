@@ -1,0 +1,16 @@
+Content
+
+The accompanying table provides information on the date and time of each reported fireball event with its approximate total optical radiated energy and its calculated total impact energy. When reported, the event’s geographic location, altitude and velocity at peak brightness are also provided. Note that data are not provided in real-time and not all fireballs are reported. A blank (empty) field in the table indicates the associated value was not reported.
+
+For more information about fireballs and bolides, please see https://cneos.jpl.nasa.gov/fireballs/intro.html.
+
+Field legend
+
+Peak Brightness Date/Time (UT) The date and time in UT (Universal Time) of this event's peak brightness.
+Latitude (deg.) Geodetic latitude in degrees north (N) or south (S) of the equator for this event.
+Longitude (deg.) Geodetic longitude in degrees east (E) or west (W) of the prime meridian for this event.
+Altitude (km) Altitude in kilometers (km) above the reference geoid for this event.
+Velocity (km/s) The magnitude of the meteor's pre-impact velocity in kilometers per second (km/s).
+Velocity Components (km/s) The magnitude of the meteor's pre-impact velocity in a geocentric Earth-fixed reference frame defined as follows: the z-axis is directed along the Earth's rotation axis towards the celestial north pole, the x-axis lies in the Earth's equatorial plane, directed towards the prime meridian, and the y-axis completes the right-handed coordinate system.
+Total Radiated Energy (J) The approximate total radiated energy in the atmosphere in Joules [a unit of energy given in kilograms times velocity squared, or kg ? (m/s)2]
+Calculated Total Impact Energy (kt) The impact energy of the event in kilotons of TNT (kt) computed from an empirical expression relating radiated and impact energy
